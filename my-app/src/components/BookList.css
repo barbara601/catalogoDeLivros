@@ -1,0 +1,11 @@
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* força 2 colunas */
+  gap: 16px;
+}
+
+@media (max-width: 600px) {
+  .book-list {
+    grid-template-columns: 1fr;
+  }
+}

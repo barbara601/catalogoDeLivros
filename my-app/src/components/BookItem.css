@@ -1,0 +1,37 @@
+.book-item {
+  background: #070b1b;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  transition: 0.2s;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.book-item:hover {
+  background: var(--card-hover);
+  transform: translateY(-2px);
+}
+
+.book-item strong {
+  font-size: 16px;
+}
+
+.book-item p {
+  color: var(--text-soft);
+  font-size: 14px;
+}
+
+/*botões lado a lado*/
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.actions button {
+  flex: 1;
+  font-size: 12px;
+}

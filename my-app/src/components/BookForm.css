@@ -1,0 +1,40 @@
+form {
+  display: grid;
+  gap: 12px;
+}
+
+input,
+select {
+  font-family: 'Poppins', sans-serif;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #070b1b;
+  color: var(--text);
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--accent);
+}
+
+input::placeholder {
+  color: var(--text-soft);
+}
+
+
+button {
+  font-family: 'Poppins', sans-serif;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: var(--accent-hover);
+}

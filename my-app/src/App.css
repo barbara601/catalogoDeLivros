@@ -1,0 +1,48 @@
+:root {
+  --bg: #15203a;
+  --card: #141d2b;
+  --card-hover: #334155;
+
+  --text: #e2e8f0;
+  --text-soft: #67768b;
+
+  --accent: #6384f1;
+  --accent-hover: #3e6ae0;
+
+  --border: #1f293a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: var(--text);
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+  background: var(--card);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 28px;
+  color: #e2e8f0;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.section {
+  margin-bottom: 32px;
+}
